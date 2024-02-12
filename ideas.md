@@ -11,3 +11,4 @@
 * hide image in mp3 spectrogram with jelly music
 * integer overflow in phase connect gacha (same mechanic as picoCTF flag_shop)
 * something huffman coding related?
+* te wo gyu shite ne audio stego
