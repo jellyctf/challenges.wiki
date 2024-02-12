@@ -12,3 +12,5 @@
 * integer overflow in phase connect gacha (same mechanic as picoCTF flag_shop)
 * something huffman coding related?
 * te wo gyu shite ne audio stego
+* ASCII to awa5.0 converter with remote code execution (not sure if feasible)
+* simple image puzzles (exif metadata, strings, corrupted file, change format)
