@@ -11,6 +11,7 @@
 * hide image in mp3 spectrogram with jelly music
 * integer overflow in phase connect gacha (same mechanic as picoCTF flag_shop)
 * something huffman coding related?
-* te wo gyu shite ne audio stego
 * ASCII to awa5.0 converter with remote code execution (not sure if feasible)
 * simple image puzzles (exif metadata, strings, corrupted file, change format)
+* some kind of dating platform with cringe tech pickup lines sent between users and spreadsheet memes when you get to jelly's admin account
+  * damn girl are you O(1)? because i want to spend constant time with you
