@@ -6,5 +6,9 @@
 * git repo reconstruction
 * simple keygen rev with xor or something 
 * simple pwn bof
-* idor
+* idor (idol pun)
 * hashed username cookie
+
+* hide image in mp3 spectrogram with jelly music
+* integer overflow in phase connect gacha (same mechanic as picoCTF flag_shop)
+* something huffman coding related?
