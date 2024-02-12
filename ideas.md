@@ -7,3 +7,4 @@
 * simple keygen rev with xor or something 
 * simple pwn bof
 * idor
+* hashed username cookie
